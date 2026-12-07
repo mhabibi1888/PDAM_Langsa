@@ -1,0 +1,21 @@
+# Konfigurasi database asli
+/config/database.php
+
+# Lindungi semua file SQL
+*.sql
+
+# File rahasia
+.env
+.env.*
+!.env.example
+
+# File log
+*.log
+
+# Folder dependensi
+/vendor/
+/node_modules/
+
+# File sementara
+.DS_Store
+Thumbs.db
